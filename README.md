@@ -9,3 +9,4 @@ Bilgi Yönetim Sistemleri dersi kapsamında GitHub uygulaması.
 - Repository ve visibility (Public / Private)
 - README ve Markdown biçimlendirme
 - Commit ile değişiklik geçmişi takibi
+- Pull Request denemesi ile eklendi.
